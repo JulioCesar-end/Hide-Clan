@@ -128,8 +128,8 @@ public class MixinEntityRenderer {
             }
         }
         
-        // Target: Força o mouse over para o target específico
-        if (targetManager.hasTarget()) {
+        // Target: Força o mouse over para o target específico (APENAS SE O MÓDULO ESTIVER ATIVO)
+        if (targetModule != null && targetModule.isEnabled() && targetManager.hasTarget()) {
             double range = mc.playerController.extendedReach() ? 6.0 : 3.0;
             EntityLivingBase target = targetManager.getTargetEntity(range);
             if (target != null) {
