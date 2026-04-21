@@ -24,10 +24,8 @@ public class CommandManager {
         //     return;
         // }
         
-        TargetManager targetManager = OrangeX.getInstance().getTargetManager();
-        if (targetManager.hasTarget() && !targetManager.isTarget(event.getTarget().getName())) {
-            event.setCancelled(true);
-        }
+        // REMOVIDO: O módulo Target já gerencia isso através do seu próprio EventAttack
+        // Não deve haver lógica de target aqui no CommandManager
     }
 
     @Subscribe
