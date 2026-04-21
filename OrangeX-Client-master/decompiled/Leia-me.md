@@ -1,0 +1,1 @@
+Esse é o projeto atualizado, o projeto principal é o backup, analise o que esse projeto tem que o principal nao tem, esse projeto foi descompilado, entao provavelmente deve ter algo obfuscado. (ex: vai analisar o AimAssist, voce analisa cada coisa que ele faz como Mixin etc.)

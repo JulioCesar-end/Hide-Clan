@@ -1,0 +1,9 @@
+package cn.xiaozhou233.gson;
+
+import cn.xiaozhou233.gson.FieldAttributes;
+
+public interface ExclusionStrategy {
+    public boolean shouldSkipField(FieldAttributes var1);
+
+    public boolean shouldSkipClass(Class<?> var1);
+}
